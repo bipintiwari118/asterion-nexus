@@ -1,0 +1,23 @@
+
+# Laravel environment and secrets
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Laravel dependencies and generated files
+backend/vendor/
+backend/node_modules/
+backend/storage/logs/*
+backend/bootstrap/cache/*.php
+
+# React dependencies and build files
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
